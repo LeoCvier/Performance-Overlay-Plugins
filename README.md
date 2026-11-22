@@ -82,4 +82,4 @@ Plugins run inside PerformanceOverlay with the same permissions as the app. Only
 ## Official plugins
 
 - [Clock](clock/README.md) — adds the local time in 24-hour format.
-- [Customizable Overlay](customizable-overlay/README.md) — configures metric visibility and order, accent color, scale, monitor, and hover fade.
+- Customization is built into PerformanceOverlay Core 1.3.0 and later. The retired standalone plugin is preserved in [`archiv/customizable-overlay/`](archiv/customizable-overlay/).
